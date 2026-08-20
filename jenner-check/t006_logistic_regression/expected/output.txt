@@ -1,0 +1,192 @@
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.HEARTF     
+Response Variable          Death_E         
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        35
+Number of Observations Used        35
+
+            Response Profile            
+   Probability modeled is Death_E='0'   
+
+Ordered Value  Death_E   Total Frequency
+-------------  --------  ---------------
+            1  0                      20
+            2  1                      15
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+anaemia   0                        1
+          1                       -1
+hbp       0                        1
+          1                       -1
+diab      0                        1
+          1                       -1
+sex       0                        1
+          1                       -1
+smk       0                        1
+          1                       -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                49.804                    43.730
+SC                 51.359                    63.950
+-2 Log L           47.804                    17.730
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     30.0731        12      0.0027
+Score                18.7893        12      0.0937
+Wald                  6.2280        12      0.9042
+
+                        Analysis of Maximum Likelihood Estimates                        
+
+Parameter                     DF   Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+------------  --------  --------  ---------  --------------  ---------------  ----------
+Intercept                      1  -100.3989         56.1393           3.1983      0.0737
+age                            1    -0.0877          0.0952           0.8483      0.3570
+anaemia       0                1    -1.6722          1.2346           1.8347      0.1756
+creatinine_p                   1    -0.0050          0.0026           3.5906      0.0581
+diab          0                1    -2.4005          1.6116           2.2187      0.1363
+eject_f                        1     0.3262          0.1582           4.2504      0.0392
+hbp           0                1     0.3670          1.0888           0.1136      0.7361
+plat                           1    -0.0000          0.0000           2.1316      0.1443
+serum_c                        1    -1.0865          2.0820           0.2724      0.6018
+serum_s                        1     0.7237          0.4092           3.1272      0.0770
+sex           0                1    -1.6422          1.3048           1.5840      0.2082
+smk           0                1     0.0818          1.1604           0.0050      0.9438
+time                           1     0.0802          0.0417           3.7045      0.0543
+
+                   Odds Ratio Estimates                   
+
+                                95% Wald Confidence Limits
+Effect          Point Estimate                            
+--------------  --------------  ------------  ------------
+age                      0.916         0.760         1.104
+anaemia 0 vs 1           0.035        <0.001         4.459
+creatinine_p             0.995         0.990         1.000
+diab 0 vs 1              0.008        <0.001         4.555
+eject_f                  1.386         1.016         1.889
+hbp 0 vs 1               2.083         0.029       148.717
+plat                     1.000         1.000         1.000
+serum_c                  0.337         0.006        19.968
+serum_s                  2.062         0.925         4.599
+sex 0 vs 1               0.037        <0.001         6.236
+smk 0 vs 1               1.178         0.012       111.277
+time                     1.083         0.999         1.176
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      95.7  Somers' D     0.913
+Percent Discordant       4.3  Gamma         0.913
+Percent Tied             0.0  Tau-a         0.461
+Pairs                    300  c             0.957
+
+          The LOGISTIC Procedure           
+             Model Information             
+
+Data Set                   WORK.HEARTF     
+Response Variable          Death_E         
+Number of Response Levels  2               
+Model                      binary logit    
+Optimization Technique     Fisher's scoring
+
+Number of Observations Read        35
+Number of Observations Used        35
+
+            Response Profile            
+   Probability modeled is Death_E='0'   
+
+Ordered Value  Death_E   Total Frequency
+-------------  --------  ---------------
+            1  0                      20
+            2  1                      15
+
+      Class Level Information       
+
+                    Design Variables
+Class     Value                     
+--------  --------  ----------------
+anaemia   0                        1
+          1                       -1
+hbp       0                        1
+          1                       -1
+diab      0                        1
+          1                       -1
+sex       0                        1
+          1                       -1
+smk       0                        1
+          1                       -1
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                49.804                    40.715
+SC                 51.359                    45.381
+-2 Log L           47.804                    34.715
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     13.0891         2      0.0014
+Score                 9.7042         2      0.0078
+Wald                  7.4769         2      0.0238
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1   -5.3301          2.0764           6.5893      0.0103
+eject_f           1    0.1197          0.0506           5.5936      0.0180
+time              1    0.0180          0.0088           4.1903      0.0407
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+eject_f            1.127         1.021         1.245
+time               1.018         1.001         1.036
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      81.7  Somers' D     0.633
+Percent Discordant      18.3  Gamma         0.633
+Percent Tied             0.0  Tau-a         0.319
+Pairs                    300  c             0.817
+
+     Summary of Stepwise Selection      
+
+    Step  Effect    Variable  Pr > ChiSq
+--------  --------  --------  ----------
+       1  Entered   eject_f       0.0172
+       2  Entered   time          0.0407
+
+Variables Selected
+
+Variable
+--------
+eject_f 
+time    
+

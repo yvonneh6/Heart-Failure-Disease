@@ -1,0 +1,64 @@
+
+                                                 The HPSPLIT Procedure                                                  
+
+Model Information
+Response Variable         DEATH_E
+Split Criterion           Entropy
+Pruning Method            Cost-Complexity
+Random Seed               15531
+Number of Observations    35
+
+Predictors
+    1. AGE
+    2. TIME
+
+Number of Leaves          3
+Final Tree Depth          2
+
+Fit Statistics
+  accuracy                   0.885714
+  misclass_rate              0.114286
+  log_loss                   0.247506
+
+ROC / AUC by Class
+Class                               AUC
+0                              0.936667
+1                              0.936667
+
+Variable Importance
+Variable                     Importance       Relative
+time                           1.000000       1.000000
+age                            0.000000       0.000000
+
+
+                                                 The HPSPLIT Procedure                                                  
+
+Model Information
+Response Variable         DEATH_E
+Split Criterion           Entropy
+Pruning Method            Cost-Complexity
+Random Seed               15531
+Number of Observations    35
+
+Predictors
+    1. AGE
+    2. SMK
+
+Number of Leaves          4
+Final Tree Depth          3
+
+Fit Statistics
+  accuracy                   0.685714
+  misclass_rate              0.314286
+  log_loss                   0.552209
+
+ROC / AUC by Class
+Class                               AUC
+0                              0.710000
+1                              0.710000
+
+Variable Importance
+Variable                     Importance       Relative
+age                            1.000000       1.000000
+smk                            0.000000       0.000000
+

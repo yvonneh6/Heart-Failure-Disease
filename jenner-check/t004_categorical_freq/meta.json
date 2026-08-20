@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_categorical_freq",
+  "source_file": "Heart Failure Disease.sas",
+  "source_blob_sha": "e8eea2fc960f1ca02d4f7dbce6d51384fbe8b566",
+  "source_commit": "b22842790575adbf8fd3ead48f69904af7dc1c36",
+  "notes": "The repo's %generate_freq_tables macro, called against each categorical predictor (anaemia, high_blood_pressure, diabetes, sex, smoking) crossed with DEATH_EVENT via PROC FREQ (chisq, exact, relrisk, riskdiff). Same inline-datalines substitution as the other bundles in this repo."
+}

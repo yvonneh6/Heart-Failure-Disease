@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_descriptive_stats",
+  "source_file": "Heart Failure Disease.sas",
+  "source_blob_sha": "e8eea2fc960f1ca02d4f7dbce6d51384fbe8b566",
+  "source_commit": "b22842790575adbf8fd3ead48f69904af7dc1c36",
+  "notes": "PROC MEANS descriptive statistics (NMISS/RANGE/MIN/Q1/MEDIAN/MEAN/Q3/MAX/STD/SKEW) on the response, numeric, and categorical variables. The original infile-based read from the sibling CSV was replaced with a 35-row stratified inline datalines sample (20 DEATH_EVENT=0, 15 DEATH_EVENT=1) so the bundle is self-contained."
+}

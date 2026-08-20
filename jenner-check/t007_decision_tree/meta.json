@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_decision_tree",
+  "source_file": "Heart Failure Disease.sas",
+  "source_blob_sha": "e8eea2fc960f1ca02d4f7dbce6d51384fbe8b566",
+  "source_commit": "b22842790575adbf8fd3ead48f69904af7dc1c36",
+  "notes": "PROC HPSPLIT decision tree (entropy split criterion, cost-complexity pruning), full model and a reduced model excluding the time variable, both with the repo's original seed=15531. Same inline-datalines substitution as the other bundles in this repo."
+}

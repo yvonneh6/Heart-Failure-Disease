@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_normality_wilcoxon",
+  "source_file": "Heart Failure Disease.sas",
+  "source_blob_sha": "e8eea2fc960f1ca02d4f7dbce6d51384fbe8b566",
+  "source_commit": "b22842790575adbf8fd3ead48f69904af7dc1c36",
+  "notes": "The repo's %normality_test and %generate_npar1way_analysis macros (PROC UNIVARIATE normality tests + PROC NPAR1WAY Wilcoxon rank-sum test), called against a 3-variable subset (age, ejection_fraction, serum_creatinine) instead of the full 7-variable NumVar list to keep the bundle's total server-side runtime under the hosted API's per-run timeout — the full 7-variable version timed out (HTTP 408) twice during self-check. Same inline-datalines substitution as the other bundles in this repo."
+}
