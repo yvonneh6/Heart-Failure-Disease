@@ -1,0 +1,527 @@
+                        Death_E=0
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  age
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                       59.800000    Sum Observations         1196.000000
+Std Deviation              11.980686    Variance                  143.536842
+Skewness                    0.456652    Kurtosis                   -0.291159
+Uncorrected SS          74248.000000    Corrected SS             2727.200000
+Coeff Variation            20.034592    Std Error Mean              2.678963
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      59.800000  Std Deviation   11.980686
+Median    60.000000  Variance       143.536842
+Mode      60.000000  Range           43.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      42.000000
+1%          42.000000
+5%          43.000000
+10%         44.500000
+25% Q1      52.500000
+50% Median  60.000000
+75% Q3      67.500000
+90%         77.500000
+95%         82.500000
+99%         85.000000
+100% Max    85.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+42.000000         4  70.000000         8
+44.000000        18  72.000000        12
+45.000000         5  75.000000        16
+45.000000        11  80.000000         3
+50.000000        15  85.000000         6
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.949564701  0.360530664
+Kolmogorov-Smirnov  0.193340553  0.392939142
+Anderson-Darling    0.404669944      0.15
+Cramer-von Mises    0.07206215  0.744547378
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  22.32207    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                        Death_E=1
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  age
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                       64.000000    Sum Observations          960.000000
+Std Deviation              13.131206    Variance                  172.428571
+Skewness                    0.989799    Kurtosis                    0.631421
+Uncorrected SS          63854.000000    Corrected SS             2414.000000
+Coeff Variation            20.517509    Std Error Mean              3.390463
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      64.000000  Std Deviation   13.131206
+Median    60.000000  Variance       172.428571
+Mode      50.000000  Range           45.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      50.000000
+1%          50.000000
+5%          50.000000
+10%         50.000000
+25% Q1      53.000000
+50% Median  60.000000
+75% Q3      73.000000
+90%         82.000000
+95%         95.000000
+99%         95.000000
+100% Max    95.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+50.000000        12  70.000000         3
+50.000000        13  73.000000         1
+50.000000        14  75.000000        15
+53.000000         8  82.000000         4
+55.000000        10  95.000000        11
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.908615916  0.12895152
+Kolmogorov-Smirnov  0.160528361  0.778414645
+Anderson-Darling    0.445024093      0.15
+Cramer-von Mises    0.065018181  0.790018556
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  18.87648    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+                        Death_E=0
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  eject_f
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                       42.400000    Sum Observations          848.000000
+Std Deviation              12.954983    Variance                  167.831579
+Skewness                    0.114475    Kurtosis                   -1.273896
+Uncorrected SS          39144.000000    Corrected SS             3188.800000
+Coeff Variation            30.554205    Std Error Mean              2.896822
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      42.400000  Std Deviation   12.954983
+Median    40.000000  Variance       167.831579
+Mode      60.000000  Range           35.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      25.000000
+1%          25.000000
+5%          25.000000
+10%         25.000000
+25% Q1      32.500000
+50% Median  40.000000
+75% Q3      55.000000
+90%         60.000000
+95%         60.000000
+99%         60.000000
+100% Max    60.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+25.000000         2  60.000000         6
+25.000000         3  60.000000         8
+25.000000         7  60.000000         9
+25.000000        20  60.000000        11
+30.000000        15  60.000000        14
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.893011192  0.030559601
+Kolmogorov-Smirnov  0.162855485  0.606841836
+Anderson-Darling    0.633346317      0.05
+Cramer-von Mises    0.070497676  0.754121926
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  14.63673    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                        Death_E=1
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  eject_f
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                       31.466667    Sum Observations          472.000000
+Std Deviation               8.122866    Variance                   65.980952
+Skewness                    0.566861    Kurtosis                    0.402398
+Uncorrected SS          15776.000000    Corrected SS              923.733333
+Coeff Variation            25.814193    Std Error Mean              2.097315
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      31.466667  Std Deviation   8.122866
+Median    30.000000  Variance       65.980952
+Mode      30.000000  Range          30.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 4.
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      20.000000
+1%          20.000000
+5%          20.000000
+10%         20.000000
+25% Q1      25.000000
+50% Median  30.000000
+75% Q3      38.000000
+90%         38.000000
+95%         50.000000
+99%         50.000000
+100% Max    50.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+20.000000         1  38.000000         6
+20.000000         8  38.000000         7
+25.000000         2  38.000000        12
+25.000000         9  38.000000        13
+25.000000        10  50.000000         3
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.928547168  0.259540161
+Kolmogorov-Smirnov  0.171643618  0.707130591
+Anderson-Darling    0.448910848      0.15
+Cramer-von Mises    0.070683661  0.754848452
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  15.00331    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+                        Death_E=0
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  serum_c
+
+                                                        Moments
+
+N                                 20    Sum Weights                       20
+Mean                        1.210000    Sum Observations           24.200000
+Std Deviation               0.590183    Variance                    0.348316
+Skewness                    2.434378    Kurtosis                    6.836640
+Uncorrected SS             35.900000    Corrected SS                6.618000
+Coeff Variation            48.775442    Std Error Mean              0.131969
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.210000  Std Deviation  0.590183
+Median    1.100000  Variance       0.348316
+Mode      1.200000  Range          2.600000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.600000
+1%          0.600000
+5%          0.650000
+10%         0.700000
+25% Q1      0.900000
+50% Median  1.100000
+75% Q3      1.200000
+90%         1.900000
+95%         2.750000
+99%         3.200000
+100% Max    3.200000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.600000        16  1.200000        19
+0.700000        14  1.300000         1
+0.700000        18  1.500000         9
+0.800000        11  2.300000        17
+0.900000         5  3.200000         6
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.720529111  0.000070134
+Kolmogorov-Smirnov  0.306759315  0.036183632
+Anderson-Darling    1.983033152    0.0001
+Cramer-von Mises    0.360685596  0.091224816
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.168827    Pr > |t|    <.0001
+                                    Sign           M        10    Pr >= |M|   <.0001
+                                    Signed Rank    S       105    Pr >= |S|   <.0001
+
+
+                        Death_E=1
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  serum_c
+
+                                                        Moments
+
+N                                 15    Sum Weights                       15
+Mean                        1.337333    Sum Observations           20.060000
+Std Deviation               0.486305    Variance                    0.236492
+Skewness                    0.489567    Kurtosis                   -1.106153
+Uncorrected SS             30.137800    Corrected SS                3.310893
+Coeff Variation            36.363770    Std Error Mean              0.125563
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.337333  Std Deviation  0.486305
+Median    1.100000  Variance       0.236492
+Mode      1.000000  Range          1.600000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.600000
+1%          0.600000
+5%          0.600000
+10%         0.900000
+25% Q1      1.000000
+50% Median  1.100000
+75% Q3      1.830000
+90%         2.000000
+95%         2.200000
+99%         2.200000
+100% Max    2.200000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.600000         7  1.830000         1
+0.900000         2  1.830000        15
+1.000000         3  1.900000        13
+1.000000         5  2.000000        11
+1.000000         9  2.200000         6
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.893588574  0.076006124
+Kolmogorov-Smirnov  0.220570487  0.400448129
+Anderson-Darling    0.819105957      0.01
+Cramer-von Mises    0.154876629  0.378232819
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  10.65066    Pr > |t|    <.0001
+                                    Sign           M       7.5    Pr >= |M|   <.0001
+                                    Signed Rank    S        60    Pr >= |S|   <.0001
+
+                              The NPAR1WAY Procedure                              
+                   Wilcoxon Scores (Rank Sums) for Variable age                   
+
+Death_E          N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+0               20       336.0000           360.0000           29.8300     16.8000
+1               15       294.0000           270.0000           29.8300     19.6000
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         0.6472
+DF                      1
+Pr > Chi-Square    0.4211
+P Value            0.4211
+
+  Wilcoxon Two-Sample Test  
+
+Statistic              Value
+------------------  --------
+S                   336.0000
+Expected Under H0   360.0000
+Std Dev Under H0     29.8336
+Z                    -0.8045
+Two-Sided Pr > |Z|    0.4211
+P Value               0.4211
+
+                              The NPAR1WAY Procedure                              
+                 Wilcoxon Scores (Rank Sums) for Variable eject_f                 
+
+Death_E          N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+0               20       436.0000           360.0000           29.7300     21.8000
+1               15       194.0000           270.0000           29.7300     12.9300
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         6.5368
+DF                      1
+Pr > Chi-Square    0.0106
+P Value            0.0106
+
+  Wilcoxon Two-Sample Test  
+
+Statistic              Value
+------------------  --------
+S                   436.0000
+Expected Under H0   360.0000
+Std Dev Under H0     29.7256
+Z                     2.5567
+Two-Sided Pr > |Z|    0.0106
+P Value               0.0106
+
+                              The NPAR1WAY Procedure                              
+                 Wilcoxon Scores (Rank Sums) for Variable serum_c                 
+
+Death_E          N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+--------  --------  -------------  -----------------  ----------------  ----------
+0               20       337.0000           360.0000           29.8000     16.8500
+1               15       293.0000           270.0000           29.8000     19.5300
+
+   Kruskal-Wallis Test   
+
+Statistic           Value
+---------------  --------
+Chi-Square         0.5959
+DF                      1
+Pr > Chi-Square    0.4402
+P Value            0.4402
+
+  Wilcoxon Two-Sample Test  
+
+Statistic              Value
+------------------  --------
+S                   337.0000
+Expected Under H0   360.0000
+Std Dev Under H0     29.7955
+Z                    -0.7719
+Two-Sided Pr > |Z|    0.4402
+P Value               0.4402
+

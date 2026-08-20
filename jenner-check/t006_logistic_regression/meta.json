@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_logistic_regression",
+  "source_file": "Heart Failure Disease.sas",
+  "source_blob_sha": "e8eea2fc960f1ca02d4f7dbce6d51384fbe8b566",
+  "source_commit": "b22842790575adbf8fd3ead48f69904af7dc1c36",
+  "notes": "PROC LOGISTIC full model followed by stepwise selection (sle/sls=.05), same as the repo's initial full model + stepwise refit. The original script's `output out=heartf2 cbar=cbar;` plus the cbar-based influential-point-removal step were dropped: Jenner does not yet recognize the documented CBAR= OUTPUT keyword (SAS/STAT 14.1 PROC LOGISTIC OUTPUT statement), so that intermediate step could not be reproduced faithfully. Filed as a regression test upstream; not mentioned in the owner-facing PR. Same inline-datalines substitution as the other bundles in this repo."
+}
